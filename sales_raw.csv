@@ -1,0 +1,14 @@
+Order ID,Date,Customer,Product,Category,Quantity,Unit Price,Region
+1001,2026-01-03,Asha,Notebook,Stationery,2,45,North
+1002,04/01/2026,Rahul,Pen,stationery,10,5,South
+1003,2026-01-05,Meera,Water Bottle,Accessories,1,250,West
+1004,,Kabir,Notebook,Stationery,3,45,East
+1005,2026-01-06,,Pen,Stationery,5,5,North
+1006,2026-01-07,Asha,Notebook,Stationery,2,45,North
+1006,2026-01-07,Asha,Notebook,Stationery,2,45,North
+1007,2026-01-08,Neha,Backpack,Accessories,1,899,South
+1008,08-01-2026,Arjun,Pen,STATIONERY,4,5,West
+1009,2026-01-09,Isha,Desk Lamp,Electronics,1,650,East
+1010,2026-01-10,Ravi,Notebook,Stationery,-1,45,North
+1011,2026-01-11,Diya,Water Bottle,Accessories,2,250,South
+1012,2026-01-12,Om,Desk Lamp,Electronics,1,650,West
